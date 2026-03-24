@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Aaman%20Sarfaraz%20Mukri&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Systems%20Thinker%20%7C%20Low-Level%20Craftsman%20%7C%20Open%20Source%20Devotee&descAlignY=58&descSize=16&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Aaman%20&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Systems%20Thinker%20%7C%20Low-Level%20Craftsman%20%7C%20Open%20Source%20Devotee&descAlignY=58&descSize=16&animation=fadeIn" />
 
 <!-- Typing SVG -->
 <a href="https://git.io/typing-svg">
@@ -11,7 +11,7 @@
 <br/>
 
 <!-- Profile Views & Followers -->
-<img src="https://komarev.com/ghpvc/?username=AamanSarfarazMukri&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=Aaman437&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
 &nbsp;
 <img src="https://img.shields.io/github/followers/AamanSarfarazMukri?style=for-the-badge&color=6d28d9&labelColor=1e1b4b&label=FOLLOWERS" />
 
