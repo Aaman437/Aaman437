@@ -74,7 +74,7 @@ public:
 </div>
 
 ---
-
+<!--
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -93,15 +93,15 @@ public:
 ## 🏆 GitHub Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=AamanSarfarazMukri&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
+<img src="https://github-profile-trophy.vercel.app/?username=Aaman437&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
 </div>
-
+-->
 ---
 
 ## 📈 Contribution Graph
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AamanSarfarazMukri&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=true&area_color=4c1d95" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aaman437&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=true&area_color=4c1d95" />
 </div>
 
 ---
